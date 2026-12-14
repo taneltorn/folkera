@@ -35,7 +35,7 @@ const router = createBrowserRouter([
             },
             {
                 path: "/tunes/:id",
-                element: <SimilarTunesContextProvider>
+                element:  <SimilarTunesContextProvider>
                     <TuneDetails/>
                 </SimilarTunesContextProvider>,
             },

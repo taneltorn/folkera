@@ -1,7 +1,7 @@
 import React, {useEffect, useState} from "react";
 import Page from "../../Page.tsx";
 import {Trans, useTranslation} from "react-i18next";
-import {useParams} from "react-router";
+import {Link, useParams} from "react-router-dom";
 import {Alert, Box, Divider, Group, Stack, Text} from "@mantine/core";
 import {Tune} from "../../model/Tune.ts";
 import {useTuneService} from "../../hooks/useTuneService.ts";
@@ -22,7 +22,6 @@ import TuneSimilarTunes from "./TuneSimilarTunes.tsx";
 import InfoMessage from "../../components/InfoMessage.tsx";
 import {IoMdAlert} from "react-icons/io";
 import {Size} from "../../utils/constants.ts";
-import {Link} from "react-router-dom";
 import {PiCaretLeft} from "react-icons/pi";
 import Loading from "../../components/Loading.tsx";
 
